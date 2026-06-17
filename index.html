@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Gajula Nikhil is a creative developer, designer, and storyteller building cinematic digital experiences with premium UI, motion, and modern web technology." />
+    <meta name="keywords" content="Gajula Nikhil, creative developer, designer, storyteller, portfolio, React, JavaScript, UI UX, cinematic portfolio" />
+    <meta name="author" content="Gajula Nikhil" />
+    <meta property="og:title" content="Gajula Nikhil | Cinematic Portfolio" />
+    <meta property="og:description" content="A cinematic, futuristic portfolio for creative developer Gajula Nikhil." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#050505" />
+    <title>Gajula Nikhil | Cinematic Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cursor-light" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Gajula Nikhil home">
+          <span class="brand-mark">N</span>
+          <span>Gajula Nikhil</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="hero-fog" aria-hidden="true"></div>
+        <div class="light-streak streak-one" aria-hidden="true"></div>
+        <div class="light-streak streak-two" aria-hidden="true"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Original Portfolio Experience</p>
+          <h1 id="hero-title" class="hero-title">Gajula Nikhil</h1>
+          <p class="hero-subtitle">Creative Developer <span></span> Designer <span></span> Storyteller</p>
+          <p class="typing-line" aria-live="polite">
+            <span id="typing-text"></span><span class="typing-caret"></span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Watch The Work</a>
+            <a class="btn btn-secondary" href="#contact">Start A Mission</a>
+          </div>
+        </div>
+        <div class="hero-orbit reveal" data-depth="18" aria-label="Cinematic developer interface preview">
+          <div class="orbit-ring ring-a"></div>
+          <div class="orbit-ring ring-b"></div>
+          <div class="holo-panel panel-main">
+            <span class="panel-kicker">Scene 01</span>
+            <strong>Building interfaces that feel alive.</strong>
+            <div class="signal-bars">
+              <i style="--h: 64%"></i>
+              <i style="--h: 42%"></i>
+              <i style="--h: 84%"></i>
+              <i style="--h: 58%"></i>
+              <i style="--h: 72%"></i>
+            </div>
+          </div>
+          <div class="holo-chip chip-a">UI/UX</div>
+          <div class="holo-chip chip-b">React</div>
+          <div class="holo-chip chip-c">Motion</div>
+        </div>
+        <a class="scroll-indicator" href="#about" aria-label="Scroll to about">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Origin</p>
+          <h2 id="about-title">A developer with a director's eye.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="portrait-stage reveal" data-depth="12">
+              <div class="portrait-card" role="img" aria-label="Cinematic portrait illustration of Gajula Nikhil">
+              <div class="portrait-silhouette"></div>
+              <div class="portrait-scan"></div>
+            </div>
+          </div>
+          <div class="story-stack">
+            <article class="glass-card reveal">
+              <span>01</span>
+              <h3>Story First</h3>
+              <p>Gajula Nikhil designs digital moments like scenes: a strong opening, controlled pacing, and a memorable final beat.</p>
+            </article>
+            <article class="glass-card reveal">
+              <span>02</span>
+              <h3>Code With Atmosphere</h3>
+              <p>Every interface is built with performance, accessibility, motion, and visual hierarchy working as one system.</p>
+            </article>
+            <article class="glass-card reveal">
+              <span>03</span>
+              <h3>Built For Impact</h3>
+              <p>Recruiters see craft. Clients see confidence. Visitors feel the work before they read a single line.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Loadout</p>
+          <h2 id="skills-title">Skills engineered for premium experiences.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal tilt-card" data-progress="96">
+            <h3>HTML</h3>
+            <p>Semantic, accessible structure for fast, expressive websites.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="94">
+            <h3>CSS</h3>
+            <p>Cinematic layouts, responsive systems, and polished visual effects.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="90">
+            <h3>JavaScript</h3>
+            <p>Interaction, animation, state, and delightful user behavior.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="86">
+            <h3>React</h3>
+            <p>Component-driven interfaces ready for scale and iteration.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="82">
+            <h3>Node.js</h3>
+            <p>Backend logic, APIs, and full-stack product foundations.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="92">
+            <h3>UI/UX Design</h3>
+            <p>Flows, hierarchy, interaction design, and product clarity.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="88">
+            <h3>Video Editing</h3>
+            <p>Rhythm, cuts, tone, and storytelling for memorable launches.</p>
+            <div class="progress"><span></span></div>
+          </article>
+          <article class="skill-card reveal tilt-card" data-progress="91">
+            <h3>Content Creation</h3>
+            <p>Ideas packaged with narrative, pacing, and audience instinct.</p>
+            <div class="progress"><span></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Now Streaming</p>
+          <h2 id="projects-title">Featured projects, presented like premieres.</h2>
+        </div>
+        <div class="filter-bar reveal" aria-label="Project filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="web">Web</button>
+          <button class="filter" type="button" data-filter="design">Design</button>
+          <button class="filter" type="button" data-filter="media">Media</button>
+        </div>
+        <div class="project-rail">
+          <article class="project-card reveal tilt-card" data-category="web">
+            <div class="project-poster poster-a">
+              <span>AI Story Platform</span>
+            </div>
+            <div class="project-content">
+              <p class="project-meta">Web App / AI / Collaboration</p>
+              <h3>PitchRoom</h3>
+              <p>An AI-powered creative room where writers and producers shape scripts, pitches, and production ideas.</p>
+              <div class="project-actions">
+                <a class="btn btn-small btn-primary" href="#" aria-label="Open PitchRoom live demo">Live Demo</a>
+                <a class="btn btn-small btn-secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal tilt-card" data-category="design">
+            <div class="project-poster poster-b">
+              <span>Luxury Dashboard</span>
+            </div>
+            <div class="project-content">
+              <p class="project-meta">UI/UX / Product Design</p>
+              <h3>Nova Control</h3>
+              <p>A command-center interface for tracking launches, metrics, tasks, and user journeys in real time.</p>
+              <div class="project-actions">
+                <a class="btn btn-small btn-primary" href="#">Live Demo</a>
+                <a class="btn btn-small btn-secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal tilt-card" data-category="media">
+            <div class="project-poster poster-c">
+              <span>Cinematic Campaign</span>
+            </div>
+            <div class="project-content">
+              <p class="project-meta">Video / Brand Story</p>
+              <h3>FrameForge</h3>
+              <p>A short-form visual identity system built around motion, hooks, and premium storytelling.</p>
+              <div class="project-actions">
+                <a class="btn btn-small btn-primary" href="#">Live Demo</a>
+                <a class="btn btn-small btn-secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal tilt-card" data-category="web">
+            <div class="project-poster poster-d">
+              <span>Portfolio System</span>
+            </div>
+            <div class="project-content">
+              <p class="project-meta">Frontend / Motion / SEO</p>
+              <h3>Gajula Original</h3>
+              <p>A high-performance personal brand site with scroll choreography, responsive layouts, and cinematic depth.</p>
+              <div class="project-actions">
+                <a class="btn btn-small btn-primary" href="#">Live Demo</a>
+                <a class="btn btn-small btn-secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Timeline</p>
+          <h2 id="experience-title">A cinematic path of craft and momentum.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <time>2023</time>
+            <h3>Started The Build</h3>
+            <p>Learned the foundations of frontend development, visual design, and digital storytelling.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <time>2024</time>
+            <h3>Shipped Interactive Work</h3>
+            <p>Created responsive websites, UI concepts, editing projects, and content-led digital experiences.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <time>2025</time>
+            <h3>Product Mindset</h3>
+            <p>Focused on speed, usability, accessibility, and brand-level polish across modern web projects.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <time>2026</time>
+            <h3>Premium Creative Systems</h3>
+            <p>Combining code, design, and motion into experiences that feel launch-ready from the first second.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section achievements" aria-labelledby="achievements-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Box Office</p>
+          <h2 id="achievements-title">Numbers with a little electricity.</h2>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card reveal">
+            <strong data-count="24">0</strong>
+            <span>Projects Completed</span>
+          </article>
+          <article class="stat-card reveal">
+            <strong data-count="12">0</strong>
+            <span>Clients Served</span>
+          </article>
+          <article class="stat-card reveal">
+            <strong data-count="1800">0</strong>
+            <span>Hours Worked</span>
+          </article>
+          <article class="stat-card reveal">
+            <strong data-count="7">0</strong>
+            <span>Awards Won</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials" aria-labelledby="testimonials-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Audience Reaction</p>
+          <h2 id="testimonials-title">People remember how the work feels.</h2>
+        </div>
+        <div class="testimonial-frame reveal">
+          <div class="testimonial-track">
+            <article class="testimonial-card">
+              <p>"Gajula Nikhil turns a simple idea into a launch moment. The polish is instantly noticeable."</p>
+              <strong>Aria Mehta</strong>
+              <span>Product Founder</span>
+            </article>
+            <article class="testimonial-card">
+              <p>"The motion, pacing, and layout felt premium without slowing the experience down."</p>
+              <strong>Rohan Varma</strong>
+              <span>Creative Director</span>
+            </article>
+            <article class="testimonial-card">
+              <p>"A rare mix of developer discipline and cinematic taste. Recruiter-friendly and client-ready."</p>
+              <strong>Maya Singh</strong>
+              <span>Design Lead</span>
+            </article>
+          </div>
+          <div class="carousel-dots" aria-label="Testimonial carousel controls">
+            <button type="button" class="active" aria-label="Show testimonial 1"></button>
+            <button type="button" aria-label="Show testimonial 2"></button>
+            <button type="button" aria-label="Show testimonial 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Final Scene</p>
+          <h2 id="contact-title">Let us make the next launch impossible to ignore.</h2>
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form reveal" action="mailto:gajulanikhil3@gmail.com" method="post" enctype="text/plain">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Project</span>
+              <textarea name="message" placeholder="Tell Gajula Nikhil what we are building..." required></textarea>
+            </label>
+            <button class="btn btn-primary submit-btn" type="submit">Send Transmission</button>
+          </form>
+          <aside class="contact-panel reveal">
+            <h3>Available for selected missions.</h3>
+            <p>Portfolio builds, product sites, UI systems, creative campaigns, and cinematic web experiences.</p>
+            <div class="social-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="mailto:gajulanikhil3@gmail.com">Email</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-glow" aria-hidden="true"></div>
+      <p>Gajula Nikhil</p>
+      <div>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="mailto:gajulanikhil3@gmail.com">Email</a>
+      </div>
+      <span>Designed like a movie. Built for the web.</span>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
